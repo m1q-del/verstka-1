@@ -5,7 +5,14 @@
 
 header{
     width: 100%;
+    top: 0;
     position: fixed;
+    border: solid 1px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    z-index: 1;
+    background-color: white;
 }
 
 .header__logo{
@@ -13,8 +20,8 @@ header{
     flex-direction: row;
     justify-content: start;
     position: relative;
-    top: 40px;
-    left: 450px;
+    top: 30px;
+    left: 400px;
 }
 
 
@@ -22,7 +29,9 @@ header{
     display: flex;
     flex-direction: row;
     justify-content: center;
-    flex-wrap: wrap;
+    position: relative;
+    left: 100px;
+    bottom: 10px;
 }
 
 
@@ -39,6 +48,22 @@ ul{
 
 
 
+.main{
+    width: 100%;
+    height: 100%;
+}
+
+.p__paper{
+    display: flex;
+}
+
+.p__item2{
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-width: 500px;
+}
+
+
 ul{
 
     list-style: none;
@@ -49,8 +74,8 @@ ul{
     flex-direction: column;
     align-items: center;
     position: relative;
-    top:200px;
-    left: 350px;
+    top: 250px;
+    right: 350px;
     font-size: 25px;
     font-family: "Roboto", sans-serif;
 
@@ -64,7 +89,7 @@ ul{
 
 .item__btn{
     border: 1px solid #7875fe;
-padding: 20px clamp(20px, 4vw, 50px);
+    padding: 20px clamp(20px, 4vw, 50px);
     background: none;
 
 
@@ -79,3 +104,20 @@ padding: 20px clamp(20px, 4vw, 50px);
     color: #7875fe;
 }
 
+
+.item__img{
+    position: relative;
+    bottom: 400px;
+    left: 620px;
+    background-image: url(https://live.verstaem.online/simple/img/hero-img.png);
+    background-size: cover;
+    width: 540px;
+    height: 550px;
+}
+
+
+.section2{
+    border: solid 1px black;
+    position: relative;
+    bottom: 150px;
+}
